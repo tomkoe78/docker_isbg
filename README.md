@@ -93,10 +93,7 @@ https://spamassassin.apache.org/full/4.0.x/doc/Mail_SpamAssassin_Conf.html
 
 ## Support
 
-Docker-ISBG is a free docker image powered by other open source. I am not able to provide full support, however if you find any bugs or if you need a new feature you can create an issue.
-If you want to support my work you can do this through my ko-fi page:
-
-https://ko-fi.com/dumpname
+No Support - Only for personal use and own development.
 
 ## License
 
