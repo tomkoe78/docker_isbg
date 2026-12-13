@@ -7,7 +7,7 @@ on:
     branches: [ "main" ]
 
 env:
-  REGISTRY_IMAGE: user4711/isbg
+  REGISTRY_IMAGE: tomkoe/isbg_docker_nv
 
 jobs:
   build:
