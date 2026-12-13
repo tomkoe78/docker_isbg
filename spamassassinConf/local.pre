@@ -1,1 +1,2 @@
 loadplugin Mail::SpamAssassin::Plugin::DCC
+loadplugin Mail::SpamAssassin::Plugin::Shortcircuit
