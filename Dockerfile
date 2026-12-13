@@ -37,7 +37,7 @@ ARG PYTHON_VERSION=3.13.5-1
 RUN apt-get update && \
     apt-get -y --no-install-recommends install \
         wget ca-certificates cron curl gcc libc6-dev libdbd-mysql-perl \
-        libmail-dkim-perl libnet-ident-perl make gpg gpg-agent \
+        libmail-dkim-perl libnet-ident-perl make gpg gpg-agent unbound \
         python3=$PYTHON_VERSION \
         python3-pip python3-venv \
         pyzor=$PYZOR_VERSION \
